@@ -5,12 +5,12 @@
 class Mrboard < Formula
   desc "GitLab MR review board for daily standups"
   homepage "https://github.com/ceffo/mrboard"
-  version "0.40.3"
+  version "0.40.4"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ceffo/mrboard/releases/download/v0.40.3/mrboard_0.40.3_darwin_amd64.tar.gz"
-      sha256 "ade94a1d08134d781dbfaeebf5ec1b46b6c10a5ef07028d1b53e5ae95c18b04d"
+      url "https://github.com/ceffo/mrboard/releases/download/v0.40.4/mrboard_0.40.4_darwin_amd64.tar.gz"
+      sha256 "a210e8529dd7cc1040ff5088da26879ee294408a24dc14944ec5447be79361db"
 
       define_method(:install) do
         bin.install "mrboard"
@@ -24,8 +24,8 @@ class Mrboard < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ceffo/mrboard/releases/download/v0.40.3/mrboard_0.40.3_darwin_arm64.tar.gz"
-      sha256 "fc94eb81e45c5ca4f9be6b8b78afefbe766c4561c75d4b96a56d2f04a3c96618"
+      url "https://github.com/ceffo/mrboard/releases/download/v0.40.4/mrboard_0.40.4_darwin_arm64.tar.gz"
+      sha256 "05435740349c792a96bdd5459c1d239ef557e344c0ada82d4d2e3b86d6bba17a"
 
       define_method(:install) do
         bin.install "mrboard"
@@ -42,8 +42,8 @@ class Mrboard < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ceffo/mrboard/releases/download/v0.40.3/mrboard_0.40.3_linux_amd64.tar.gz"
-      sha256 "91f93424e3ba12b311cbce8354691f4c1a70760daf94cf51b2e0152e9ddd7f82"
+      url "https://github.com/ceffo/mrboard/releases/download/v0.40.4/mrboard_0.40.4_linux_amd64.tar.gz"
+      sha256 "1064abc3eaa1589850189255049e8b778df39d282c4af812ca85b6e46f351cbd"
       define_method(:install) do
         bin.install "mrboard"
         # shell_parameter_format: :cobra already appends `completion <shell>` to the
@@ -56,8 +56,8 @@ class Mrboard < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ceffo/mrboard/releases/download/v0.40.3/mrboard_0.40.3_linux_arm64.tar.gz"
-      sha256 "5b6411573740d52291fb486e68ffebd4903029652d5deaf635011b2e4f0bade0"
+      url "https://github.com/ceffo/mrboard/releases/download/v0.40.4/mrboard_0.40.4_linux_arm64.tar.gz"
+      sha256 "2c0ae3384f8cd19651f1fd368d3ee1edd0e7946bd72508442ae2aaba099dfcd1"
       define_method(:install) do
         bin.install "mrboard"
         # shell_parameter_format: :cobra already appends `completion <shell>` to the
